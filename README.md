@@ -15,13 +15,13 @@ Aplicativo Android nativo (Kotlin + Jetpack Compose + Material 3) para monitoram
 
 ## Download do APK (Android 8.0+)
 
-Baixe o aplicativo compilado diretamente neste repositório privado:
+Baixe o aplicativo compilado diretamente:
 
-- **[Baixar VitaSync-v1.0.0.apk](./apk/VitaSync-v1.0.0.apk?raw=true)** (`arm64-v8a` + `armeabi-v7a`, 62 MB)
+- **[Baixar VitaSync-v1.0.0.apk](https://github.com/anewbies/VitaSync/raw/main/apk/VitaSync-v1.0.0.apk)** (`arm64-v8a` + `armeabi-v7a`, 61,3 MB)
 
 ### Como instalar no celular
-1. Abra o link acima estando logado na sua conta GitHub no celular Android e toque em **Download**.
-2. Abra o arquivo `VitaSync-v1.0.0.apk` baixado e permita a instalação de fontes desconhecidas se solicitado.
+1. Toque no link acima pelo navegador do celular Android para baixar o arquivo `VitaSync-v1.0.0.apk`.
+2. Abra o arquivo baixado e permita a instalação de fontes desconhecidas se solicitado.
 3. No aplicativo, abra a aba **G. Health** para conectar ao **Google Health Connect**.
 
 ## Compilação
